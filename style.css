@@ -1,0 +1,131 @@
+:root {
+  --bg: #0d1117;
+  --bg2: #1b2330;
+  --card: rgba(25, 34, 47, 0.9);
+  --line: rgba(110, 145, 176, 0.35);
+  --text: #ecf5ff;
+  --muted: #adc6df;
+  --accent: #64d4ff;
+  --accent2: #ffb454;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Lucida Sans", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 12% 9%, rgba(100, 212, 255, 0.2), transparent 34%),
+    radial-gradient(circle at 86% 5%, rgba(255, 180, 84, 0.16), transparent 33%),
+    linear-gradient(155deg, #06090d, #111822 44%, #0a1119);
+}
+
+.shell {
+  width: min(1240px, 95vw);
+  margin: 2rem auto;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+}
+
+.editor-panel,
+.results-grid article {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--card);
+}
+
+.editor-panel {
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #d8e9f7;
+  font-size: 0.92rem;
+}
+
+textarea {
+  width: 100%;
+  min-height: 110px;
+  resize: vertical;
+  border-radius: 0.68rem;
+  border: 1px solid rgba(110, 145, 176, 0.35);
+  background: rgba(13, 20, 28, 0.8);
+  color: var(--text);
+  padding: 0.68rem;
+  font-family: "Consolas", "Monaco", monospace;
+  font-size: 0.93rem;
+}
+
+.actions {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+button {
+  border: 1px solid var(--line);
+  background: linear-gradient(150deg, #223142, #1a2735);
+  color: var(--text);
+  border-radius: 0.62rem;
+  padding: 0.55rem 0.84rem;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+}
+
+button.ghost:hover {
+  border-color: var(--accent2);
+}
+
+.results-grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.results-grid article {
+  padding: 0.85rem;
+}
+
+.results-grid h2 {
+  margin: 0 0 0.6rem;
+  font-size: 0.98rem;
+}
+
+pre {
+  margin: 0;
+  min-height: 180px;
+  border: 1px solid rgba(110, 145, 176, 0.28);
+  border-radius: 0.62rem;
+  padding: 0.6rem;
+  background: rgba(11, 18, 25, 0.72);
+  color: #dcedff;
+  font-family: "Consolas", "Monaco", monospace;
+  font-size: 0.85rem;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 960px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+}

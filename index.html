@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compiler Pipeline Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Compiler Pipeline Playground</h1>
+      <p>Type arithmetic expressions and inspect tokenization, AST, optimization, and evaluation.</p>
+    </header>
+
+    <section class="editor-panel">
+      <label for="sourceInput">Source Expression</label>
+      <textarea id="sourceInput" spellcheck="false">(12 + 4) * (7 - 3) + 8 / 2 - (5 - 1)</textarea>
+      <div class="actions">
+        <button id="analyzeBtn">Analyze</button>
+        <button id="exampleBtn">Load Hard Example</button>
+        <button id="clearBtn" class="ghost">Clear</button>
+      </div>
+    </section>
+
+    <section class="results-grid">
+      <article>
+        <h2>Tokens</h2>
+        <pre id="tokensView"></pre>
+      </article>
+      <article>
+        <h2>AST (Original)</h2>
+        <pre id="astView"></pre>
+      </article>
+      <article>
+        <h2>AST (Optimized)</h2>
+        <pre id="optAstView"></pre>
+      </article>
+      <article>
+        <h2>Evaluation</h2>
+        <pre id="evalView"></pre>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
